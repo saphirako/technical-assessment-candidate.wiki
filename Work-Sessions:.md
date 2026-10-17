@@ -10,4 +10,4 @@ A couple things I've had to iron out with CARSON:
 
 Blockers/Unknowns/Things I'm thinking about:
 * Currently don't have the API URL needed to pull data -- waiting on recruiter to send it along
-* Looks like there's several avenues to go down for this assessment: backend, frontend, and data/ETL -- gonna sleep on which one I want to tackle ultimately.
+* Looks like there's several avenues to go down for this assessment: backend, frontend, and data/ETL -- gonna sleep on what order I want to tackle these. Leaning toward ETL -> Backend -> Frontend
