@@ -9,5 +9,7 @@ A couple things I've had to iron out with CARSON:
 * I've made the initial setup PR so I can start fresh on this in the next few days.
 
 Blockers/Unknowns/Things I'm thinking about:
-* Currently don't have the API URL needed to pull data -- waiting on recruiter to send it along
+* ~~Currently don't have the API URL needed to pull data -- waiting on recruiter to send it along~~
 * Looks like there's several avenues to go down for this assessment: backend, frontend, and data/ETL -- gonna sleep on what order I want to tackle these. Leaning toward ETL -> Backend -> Frontend
+
+edit: While I was looking at the repo post-PR merge, I noticed the URL I was "missing" was already committed to the example file. Unblocked! 🥳
