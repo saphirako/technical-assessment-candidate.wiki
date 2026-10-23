@@ -1,6 +1,15 @@
 # What is this?
 I'm going to use this as a scratchpad while I go about working on the take home challenge I was sent. I'll use it to keep track of my work and what was on my mind at the time. (I figure it might be useful for folks that want to see how I work before we meet up in the interview.)
 
+## 23 Oct. @ 10:04
+I think I'm about done with work for before the interview. Currently waiting for the OpenAPI integration PR to open. After that, I'll update the draft Orval PR and call it. Here's where things currently stand:
+
+* Backend `/replacements` endpoint is implemented and supports filtering and ordering.
+* OpenAPI PR implementation is underway. Currently undergoing revisions from review comments I've made.
+* Orval type gen is awaiting the OpenAPI PR and then should be mergeable with minimal adjustments. (God willing!)
+* Frontend is greendfield -- aside from the type gen PR, there's nothing done yet so I think that's where I'd wager we spend most of our time in the interview...
+* I decided against the migration harness I mentioned in previous stream-of-consciousness update. Wayyyy too ambitious for a quick-and-dirty interview project.
+
 ## 23 Oct. @ 8:49
 Alright, 1 hour and change in. Some quick thoughts:
 * I've chosen SQLite for the db solution since it's a quick and dirty and allows me to move fast without needing to fiddle with the other containers.
