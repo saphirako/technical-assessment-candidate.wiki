@@ -8,6 +8,7 @@ Alright, 1 hour and change in. Some quick thoughts:
 * The `mpn` field seems like it's vendor specific so likelihood of duplication across manufacturers seems high. (Especially with high collision format like 10 alphanumeric key.)
 
 Next up:
+* Quick migration harness in case we decide we want to go that route in the call.
 * Plug in swagger on the API
 * Get Orval configured in the frontend to pull the schema dynamically
 
