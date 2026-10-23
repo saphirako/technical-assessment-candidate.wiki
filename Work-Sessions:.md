@@ -1,6 +1,13 @@
 # What is this?
 I'm going to use this as a scratchpad while I go about working on the take home challenge I was sent. I'll use it to keep track of my work and what was on my mind at the time. (I figure it might be useful for folks that want to see how I work before we meet up in the interview.)
 
+## 23 Oct. @ 15:21
+Totally got pulled into an unexpected call first thing this morning and it's been non-stop all day. 😅 All PRs are officially through. A couple thoughts I had for the backend setup:
+
+* The README mentions that certain component types have required attribute fields. We probably would want to have some sort of enforceable sub-type. Right now, we're just validating the key-value pairs match the stated shape the README provides (eg. `attributeX`). I didn't mention this explicitly when working with my agent and we might have missed this acceptance criteria.
+* Solution for this would be a mapping object that states the expected shape of attributes and parse against it at ETL-level.
+
+
 ## 23 Oct. @ 10:04
 I think I'm about done with work for before the interview. Currently waiting for the OpenAPI integration PR to open. After that, I'll update the draft Orval PR and call it. Here's where things currently stand:
 
