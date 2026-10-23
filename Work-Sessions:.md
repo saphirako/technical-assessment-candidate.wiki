@@ -1,6 +1,19 @@
 # What is this?
 I'm going to use this as a scratchpad while I go about working on the take home challenge I was sent. I'll use it to keep track of my work and what was on my mind at the time. (I figure it might be useful for folks that want to see how I work before we meet up in the interview.)
 
+## 23 Oct. @ 8:49
+Alright, 1 hour and change in. Some quick thoughts:
+* I've chosen SQLite for the db solution since it's a quick and dirty and allows me to move fast without needing to fiddle with the other containers.
+* I added SQLAlchemy to the project to enforce a schema shape in ETL. It should also make the swagger generator easier since they have a well-supported pipeline with OpenAPI.
+* The `mpn` field seems like it's vendor specific so likelihood of duplication across manufacturers seems high. (Especially with high collision format like 10 alphanumeric key.)
+
+Next up:
+* Plug in swagger on the API
+* Get Orval configured in the frontend to pull the schema dynamically
+
+I'm thinking I'll work through the frontend work in the actual session?
+
+
 ## 16 Oct. @ 23:08
 I've forked the repo. I'm planning on using my normal PR approach to development and didn't want to inundate the interviewers with PR notifications. Plus, my review sessions could be loud notification-wise.
 
