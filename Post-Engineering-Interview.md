@@ -7,7 +7,7 @@ In the moment while we were talking on the call, this didn't really click. I did
 * `roh_compliance`, `max_operating_temp`, etc. would be provided as overrides for the values from the part they're trying to replace.
 
 If this understanding is correct, the flow would be something like:
-POST with full body -> query DB for this attributes matching this product's stored attributes, overriding with whatever attributes are provided in the request
+POST with full body -> query DB for the corresponding product's attributes, overriding with whatever attributes are additionally provided in the body
 
 Really wish I was able to grasp that difference in the call... 😓 
 
